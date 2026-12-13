@@ -1,6 +1,6 @@
 // Tailwind config for book-a-call.html. Rebuild with: npm run build:css
 module.exports = {
-  content: ["./book-a-call.html"],
+  content: ["./book-a-call.html", "./privacy-policy.html"],
   theme: {
     "extend": {
       "colors": {
